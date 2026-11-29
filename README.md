@@ -1,0 +1,228 @@
+# Fuerteventura Trails
+
+Aplicación web interactiva para explorar rutas de senderismo y paseo en la isla de Fuerteventura.
+
+## 1. Descripción del proyecto
+
+Fuerteventura Trails es una aplicación web desarrollada como proyecto educativo. Permite consultar diferentes rutas de senderismo, visualizar sus trazados sobre un mapa interactivo y utilizar la geolocalización del navegador para conocer la posición del usuario.
+
+Todas las rutas tienen como punto de origen oficial el Parque Tecnológico de Fuerteventura.
+
+## 2. Objetivos
+
+- Mostrar rutas de senderismo de Fuerteventura.
+- Consultar información sobre cada recorrido.
+- Visualizar trazados GPS mediante GeoJSON.
+- Mostrar puntos de interés (POI).
+- Permitir la geolocalización del usuario.
+- Calcular la distancia en línea recta hasta el inicio de cada ruta.
+- Adaptar la aplicación a dispositivos móviles y ordenadores.
+- Aplicar criterios de accesibilidad web.
+
+## 3. Tecnologías utilizadas
+
+- HTML5: estructura de las páginas.
+- CSS3: estilos y diseño responsive.
+- JavaScript y TypeScript: lógica de la aplicación.
+- React: desarrollo de componentes e interfaz.
+- Vite: entorno de desarrollo y construcción.
+- React Router: navegación entre páginas.
+- React Leaflet y Leaflet: mapas interactivos.
+- GeoJSON: almacenamiento y representación de los trazados GPS.
+- OpenStreetMap: cartografía callejera.
+- Esri World Imagery: cartografía satélite.
+- Geolocation API: obtención de la posición del usuario.
+- Git y GitHub: control de versiones.
+
+## 4. Rutas disponibles
+
+La aplicación incorpora tres recorridos:
+
+1. Parque Tecnológico – Los Estancos – Tetir.
+2. Parque Tecnológico – Barranco de Río Cabras – Puerto del Rosario.
+3. Parque Tecnológico – Casillas del Ángel.
+
+Punto de origen obligatorio:
+
+- Latitud: 28.52365
+- Longitud: -13.89290
+- Lugar: Parque Tecnológico de Fuerteventura.
+
+Las conexiones provisionales entre el punto de origen y los tracks GPS deben validarse antes de considerarse caminos transitables.
+
+## 5. Funcionalidades
+
+### Página de inicio
+Presentación del proyecto y acceso a las rutas disponibles.
+
+### Listado de rutas
+Permite consultar y filtrar recorridos por nombre, dificultad y distancia.
+
+### Detalle de cada ruta
+Muestra información del recorrido, fotografía, puntos de interés y mapa.
+
+### Mapa interactivo
+Incluye:
+- Vista callejera.
+- Vista satélite.
+- Trazados GeoJSON.
+- Marcadores de inicio.
+- Puntos de interés.
+- Posición del usuario.
+
+### Geolocalización
+Utiliza `navigator.geolocation` para:
+- Solicitar permiso al usuario.
+- Obtener sus coordenadas.
+- Actualizar la posición mediante seguimiento GPS.
+- Mostrar la precisión aproximada.
+- Calcular la distancia en línea recta al inicio del track GPS.
+
+La geolocalización requiere HTTPS o localhost y depende de los permisos y servicios de ubicación del dispositivo.
+
+## 6. Estructura del proyecto
+
+La estructura principal del proyecto es:
+
+```text
+Fuerteventura-Trails/
+│
+├── public/
+│   └── data/
+│       └── Archivos GeoJSON
+│
+├── src/
+│   ├── components/
+│   │   ├── MapView.tsx
+│   │   └── CurrentLocationMap.tsx
+│   │
+│   ├── data/
+│   │   └── trails.ts
+│   │
+│   ├── pages/
+│   │
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── styles.css
+│
+├── index.html
+├── package.json
+├── README.md
+└── LICENSE
+```
+
+Nota: adaptar el árbol a los nombres y carpetas reales del repositorio.
+
+## 7. Instalación y ejecución
+
+Requisitos:
+- Node.js.
+- npm.
+- Git.
+
+Clonar el repositorio:
+
+```bash
+git clone URL_DEL_REPOSITORIO
+```
+
+Entrar en la carpeta:
+
+```bash
+cd NOMBRE_DEL_PROYECTO
+```
+
+Instalar dependencias:
+
+```bash
+npm install
+```
+
+Iniciar el servidor de desarrollo:
+
+```bash
+npm run dev
+```
+
+Abrir la dirección local indicada por Vite, normalmente:
+
+```text
+http://localhost:5173
+```
+
+## 8. Construcción del proyecto
+
+Para generar la versión de producción:
+
+```bash
+npm run build
+```
+
+Para comprobar la versión generada:
+
+```bash
+npm run preview
+```
+
+Los archivos optimizados se generan en la carpeta `dist`.
+
+## 9. Accesibilidad
+
+El proyecto contempla:
+- HTML semántico.
+- Textos alternativos en imágenes.
+- Etiquetas ARIA en elementos interactivos.
+- Mensajes de estado para la geolocalización.
+- Navegación mediante teclado.
+- Indicadores de foco.
+- Alternativa textual a la información del mapa.
+
+El cumplimiento WCAG AA debe verificarse mediante auditorías automáticas y pruebas manuales.
+
+## 10. Licencias y atribuciones
+
+Contenidos originales del proyecto:
+
+Creative Commons BY-NC-SA 4.0.
+
+Código fuente:
+
+Licencia MIT.
+
+Cartografía:
+
+- OpenStreetMap contributors.
+- Esri World Imagery.
+
+Las imágenes, datos geográficos y otros recursos de terceros conservan sus respectivas licencias y atribuciones.
+
+## 11. Autoría
+
+Autor: [TU NOMBRE COMPLETO]
+
+Proyecto educativo desarrollado individualmente.
+
+Centro educativo: [NOMBRE DEL CENTRO]
+
+Curso académico: 2026-2027.
+
+## 12. Despliegue
+
+La aplicación está preparada para su publicación en plataformas compatibles con proyectos Vite, como Vercel o Netlify.
+
+La versión publicada debe funcionar mediante HTTPS para permitir la utilización de la Geolocation API.
+
+URL de producción: [AÑADIR ENLACE]
+
+## 13. Mejoras futuras
+
+- Validación de los trazados sobre caminos reales.
+- Incorporación de información altimétrica.
+- Cálculo de desnivel acumulado.
+- Mejoras de accesibilidad.
+- Optimización para dispositivos móviles.
+- Incorporación de más rutas de senderismo.
+
+---
+
+Proyecto educativo Fuerteventura Trails.
