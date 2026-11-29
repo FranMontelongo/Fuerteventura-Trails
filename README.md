@@ -33,6 +33,8 @@ Todas las rutas tienen como punto de origen oficial el Parque Tecnológico de Fu
 - Esri World Imagery: cartografía satélite.
 - Geolocation API: obtención de la posición del usuario.
 - Git y GitHub: control de versiones.
+- Vercel: alojamiento y despliegue de la aplicación.
+- Zenodo: archivo y publicación de la versión del proyecto.
 
 ## 4. Rutas disponibles
 
@@ -116,7 +118,7 @@ Fuerteventura-Trails/
 └── LICENSE
 ```
 
-Nota: adaptar el árbol a los nombres y carpetas reales del repositorio.
+Nota: este árbol representa la estructura orientativa del proyecto. Los nombres y carpetas deben coincidir con los archivos reales del repositorio.
 
 ## 7. Instalación y ejecución
 
@@ -203,21 +205,20 @@ Las imágenes, datos geográficos y otros recursos de terceros conservan sus res
 
 ## 11. Autoría
 
-Autor: [TU NOMBRE COMPLETO]
-
-Proyecto educativo desarrollado individualmente.
-
-Centro educativo: [NOMBRE DEL CENTRO]
-
-Curso académico: 2026-2027.
+- **Autor:** Fran Montelongo.
+- **Tipo de proyecto:** Educativo e individual.
+- **Centro educativo:** [Nombre del centro].
+- **Curso académico:** 2026-2027.
 
 ## 12. Despliegue
 
-La aplicación está preparada para su publicación en plataformas compatibles con proyectos Vite, como Vercel o Netlify.
+La aplicación está publicada mediante Vercel y puede consultarse desde cualquier dispositivo con conexión a Internet.
 
-La versión publicada debe funcionar mediante HTTPS para permitir la utilización de la Geolocation API.
+- **URL de producción:** https://fuerteventura-trails-3byb-m4ytyzsyz-fran-fb0a.vercel.app
+- **Plataforma:** Vercel.
+- **Protocolo:** HTTPS.
 
-URL de producción: [AÑADIR ENLACE]
+La conexión HTTPS permite utilizar la Geolocation API siempre que el usuario conceda los permisos necesarios.
 
 ## 13. Publicación y DOI
 
@@ -226,6 +227,7 @@ El código fuente del proyecto está alojado en GitHub y la versión `v1.0.0` ha
 - **Repositorio GitHub:** https://github.com/FranMontelongo/Fuerteventura-Trails
 - **Versión publicada:** `v1.0.0`
 - **DOI:** [10.5281/zenodo.24660780](https://doi.org/10.5281/zenodo.24660780)
+- **Registro en Zenodo:** https://zenodo.org/records/24660780
 
 El DOI permite identificar y citar la versión archivada del proyecto.
 
@@ -240,4 +242,5 @@ El DOI permite identificar y citar la versión archivada del proyecto.
 
 ---
 
-Proyecto educativo Fuerteventura Trails.
+Proyecto educativo Fuerteventura Trails.  
+Curso académico 2026-2027.
