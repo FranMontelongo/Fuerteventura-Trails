@@ -1,3 +1,4 @@
+
 /**
  * Datos de las rutas de Fuerteventura Trails.
  *
@@ -209,7 +210,7 @@ export const trails: Trail[] = [
     duration: null,
 
     image:
-      "https://s1.wklcdn.com/image_6/187427/119701168/76735087Master.jpg",
+      "https://s0.wklcdn.com/image_131/3933710/68098902/44882457Master.jpg",
 
     imageAlt:
       "Paisaje del Barranco de Río Cabras",

@@ -97,8 +97,12 @@ La estructura principal del proyecto es:
 Fuerteventura-Trails/
 │
 ├── public/
-│   └── data/
-│       └── Archivos GeoJSON
+│   └── routes/
+│       ├── tetir.geojson
+│       ├── rio-cabras.geojson
+│       └── casillas.geojson
+│
+├── scripts/
 │
 ├── src/
 │   ├── components/
@@ -117,10 +121,11 @@ Fuerteventura-Trails/
 ├── index.html
 ├── package.json
 ├── README.md
-└── LICENSE
+├── LICENSE
+└── LICENSE-CONTENT.md
 ```
 
-Nota: este árbol representa la estructura orientativa del proyecto. Los nombres y carpetas deben coincidir con los archivos reales del repositorio.
+Nota: este árbol representa la estructura principal del proyecto. Puede haber otros archivos y carpetas adicionales.
 
 ## 7. Instalación y ejecución
 
@@ -206,7 +211,7 @@ Esta licencia permite compartir y adaptar los contenidos siempre que se reconozc
 
 ### Código fuente
 
-El código fuente del proyecto se distribuye bajo la licencia MIT, siempre que se incluya el archivo `LICENSE` correspondiente.
+El código fuente del proyecto se distribuye bajo la licencia MIT, según las condiciones recogidas en el archivo `LICENSE`.
 
 ### Fotografías
 
@@ -218,7 +223,7 @@ Las fotografías utilizadas proceden de fuentes externas y mantienen sus propias
 - **Casillas del Ángel – Iglesia de Santa Ana:** fotografía de Frank Vincentz, publicada en Wikimedia Commons bajo licencia CC BY-SA 3.0.  
   https://commons.wikimedia.org/wiki/File:Puerto_del_Rosario_Casillas_del_%C3%81ngel_-_Lugar_Casillas_del_%C3%81ngel_-_Iglesia_de_Santa_Ana_01_ies.jpg
 
-- **Barranco de Río Cabras:** imagen alojada en un servidor externo (`s1.wklcdn.com`). Su autoría y licencia de uso no han podido verificarse. No se atribuye una licencia propia a esta fotografía.
+- **Barranco de Río Cabras:** fotografía alojada en un servidor externo (`s0.wklcdn.com`). Su autoría y licencia de uso no han podido verificarse. No se atribuye una licencia propia a esta fotografía.
 
 ### Cartografía
 
@@ -231,7 +236,7 @@ Los recursos externos conservan sus respectivas condiciones de uso y atribucione
 
 - **Autor:** Fran Montelongo.
 - **Tipo de proyecto:** Educativo e individual.
-- **Centro educativo:** [Nombre del centro].
+- **Centro educativo:** CIFP Majada Marcial.
 - **Curso académico:** 2026-2027.
 
 ## 12. Despliegue
@@ -267,4 +272,5 @@ El DOI permite identificar y citar la versión archivada del proyecto.
 ---
 
 Proyecto educativo Fuerteventura Trails.  
+Centro educativo: CIFP Majada Marcial.  
 Curso académico 2026-2027.
