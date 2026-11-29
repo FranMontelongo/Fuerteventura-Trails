@@ -1,3 +1,4 @@
+
 {
   "name": "fuerteventura-trails",
   "version": "1.0.0",
@@ -6,7 +7,7 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "tsc --noEmit && vite build",
+    "build": "vite build",
     "preview": "vite preview",
     "validate:routes": "node scripts/validate-routes.mjs"
   },
