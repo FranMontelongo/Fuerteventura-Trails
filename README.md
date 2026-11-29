@@ -53,15 +53,19 @@ Las conexiones provisionales entre el punto de origen y los tracks GPS deben val
 ## 5. Funcionalidades
 
 ### Página de inicio
+
 Presentación del proyecto y acceso a las rutas disponibles.
 
 ### Listado de rutas
+
 Permite consultar y filtrar recorridos por nombre, dificultad y distancia.
 
 ### Detalle de cada ruta
+
 Muestra información del recorrido, fotografía, puntos de interés y mapa.
 
 ### Mapa interactivo
+
 Incluye:
 - Vista callejera.
 - Vista satélite.
@@ -71,6 +75,7 @@ Incluye:
 - Posición del usuario.
 
 ### Geolocalización
+
 Utiliza `navigator.geolocation` para:
 - Solicitar permiso al usuario.
 - Obtener sus coordenadas.
@@ -123,13 +128,13 @@ Requisitos:
 Clonar el repositorio:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/FranMontelongo/Fuerteventura-Trails.git
 ```
 
 Entrar en la carpeta:
 
 ```bash
-cd NOMBRE_DEL_PROYECTO
+cd Fuerteventura-Trails
 ```
 
 Instalar dependencias:
@@ -214,7 +219,17 @@ La versión publicada debe funcionar mediante HTTPS para permitir la utilizació
 
 URL de producción: [AÑADIR ENLACE]
 
-## 13. Mejoras futuras
+## 13. Publicación y DOI
+
+El código fuente del proyecto está alojado en GitHub y la versión `v1.0.0` ha sido publicada y archivada en Zenodo.
+
+- **Repositorio GitHub:** https://github.com/FranMontelongo/Fuerteventura-Trails
+- **Versión publicada:** `v1.0.0`
+- **DOI:** [10.5281/zenodo.24660780](https://doi.org/10.5281/zenodo.24660780)
+
+El DOI permite identificar y citar la versión archivada del proyecto.
+
+## 14. Mejoras futuras
 
 - Validación de los trazados sobre caminos reales.
 - Incorporación de información altimétrica.
