@@ -44,7 +44,7 @@ La aplicación incorpora tres recorridos:
 2. Parque Tecnológico – Barranco de Río Cabras – Puerto del Rosario.
 3. Parque Tecnológico – Casillas del Ángel.
 
-Punto de origen obligatorio:
+Punto de origen oficial:
 
 - Latitud: 28.52365
 - Longitud: -13.89290
@@ -69,6 +69,7 @@ Muestra información del recorrido, fotografía, puntos de interés y mapa.
 ### Mapa interactivo
 
 Incluye:
+
 - Vista callejera.
 - Vista satélite.
 - Trazados GeoJSON.
@@ -79,6 +80,7 @@ Incluye:
 ### Geolocalización
 
 Utiliza `navigator.geolocation` para:
+
 - Solicitar permiso al usuario.
 - Obtener sus coordenadas.
 - Actualizar la posición mediante seguimiento GPS.
@@ -122,30 +124,31 @@ Nota: este árbol representa la estructura orientativa del proyecto. Los nombres
 
 ## 7. Instalación y ejecución
 
-Requisitos:
+### Requisitos
+
 - Node.js.
 - npm.
 - Git.
 
-Clonar el repositorio:
+### Clonar el repositorio
 
 ```bash
 git clone https://github.com/FranMontelongo/Fuerteventura-Trails.git
 ```
 
-Entrar en la carpeta:
+### Entrar en la carpeta
 
 ```bash
 cd Fuerteventura-Trails
 ```
 
-Instalar dependencias:
+### Instalar dependencias
 
 ```bash
 npm install
 ```
 
-Iniciar el servidor de desarrollo:
+### Iniciar el servidor de desarrollo
 
 ```bash
 npm run dev
@@ -176,6 +179,7 @@ Los archivos optimizados se generan en la carpeta `dist`.
 ## 9. Accesibilidad
 
 El proyecto contempla:
+
 - HTML semántico.
 - Textos alternativos en imágenes.
 - Etiquetas ARIA en elementos interactivos.
@@ -188,20 +192,40 @@ El cumplimiento WCAG AA debe verificarse mediante auditorías automáticas y pru
 
 ## 10. Licencias y atribuciones
 
-Contenidos originales del proyecto:
+Las licencias de los recursos del proyecto se diferencian según su procedencia.
 
-Creative Commons BY-NC-SA 4.0.
+### Contenidos originales
 
-Código fuente:
+Los textos, descripciones y documentación originales creados para este proyecto se publican bajo la licencia:
 
-Licencia MIT.
+**Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0).**
 
-Cartografía:
+https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es
+
+Esta licencia permite compartir y adaptar los contenidos siempre que se reconozca la autoría, no se utilicen con fines comerciales y las obras derivadas mantengan la misma licencia.
+
+### Código fuente
+
+El código fuente del proyecto se distribuye bajo la licencia MIT, siempre que se incluya el archivo `LICENSE` correspondiente.
+
+### Fotografías
+
+Las fotografías utilizadas proceden de fuentes externas y mantienen sus propias licencias:
+
+- **Tetir – Iglesia de Santo Domingo de Guzmán:** fotografía de Frank Vincentz, publicada en Wikimedia Commons bajo licencia CC BY-SA 3.0.  
+  https://commons.wikimedia.org/wiki/File:Puerto_del_Rosario_Tetir_-_Plaza_Juan_Rodriguez_-_Iglesia_Santo_Domingo_de_Guzm%C3%A1n_01_ies.jpg
+
+- **Casillas del Ángel – Iglesia de Santa Ana:** fotografía de Frank Vincentz, publicada en Wikimedia Commons bajo licencia CC BY-SA 3.0.  
+  https://commons.wikimedia.org/wiki/File:Puerto_del_Rosario_Casillas_del_%C3%81ngel_-_Lugar_Casillas_del_%C3%81ngel_-_Iglesia_de_Santa_Ana_01_ies.jpg
+
+- **Barranco de Río Cabras:** imagen alojada en un servidor externo (`s1.wklcdn.com`). Su autoría y licencia de uso no han podido verificarse. No se atribuye una licencia propia a esta fotografía.
+
+### Cartografía
 
 - OpenStreetMap contributors.
 - Esri World Imagery.
 
-Las imágenes, datos geográficos y otros recursos de terceros conservan sus respectivas licencias y atribuciones.
+Los recursos externos conservan sus respectivas condiciones de uso y atribuciones. Las licencias de los contenidos originales y del código no sustituyen las licencias de terceros.
 
 ## 11. Autoría
 
@@ -226,7 +250,7 @@ El código fuente del proyecto está alojado en GitHub y la versión `v1.0.0` ha
 
 - **Repositorio GitHub:** https://github.com/FranMontelongo/Fuerteventura-Trails
 - **Versión publicada:** `v1.0.0`
-- **DOI:** [10.5281/zenodo.24660780](https://doi.org/10.5281/zenodo.24660780)
+- **DOI:** https://doi.org/10.5281/zenodo.24660780
 - **Registro en Zenodo:** https://zenodo.org/records/24660780
 
 El DOI permite identificar y citar la versión archivada del proyecto.
